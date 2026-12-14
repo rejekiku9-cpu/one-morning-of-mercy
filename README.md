@@ -11,8 +11,8 @@ python3 main.py
 ## make.fun badges
 
 ![Entry badge](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496.svg)
-![Rank badge](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/rejekiku9-cpu/one-morning-of-mercy.svg)
-![Reward badge](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/rejekiku9-cpu/one-morning-of-mercy-reward.svg)
+![Rank badge](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/rejekiku9-cpu/one-morning-of-mercy/rank.svg)
+![Reward badge](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/rejekiku9-cpu/one-morning-of-mercy/reward.svg)
 
 [View on make.fun](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
 
